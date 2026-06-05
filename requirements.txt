@@ -9,7 +9,7 @@ jmespath==1.0.1
 pipenv==2023.7.4
 platformdirs==4.3.6
 python-dateutil==2.9.0.post0
-requests==2.32.3
+requests==2.33.0
 s3transfer==0.10.4
 six==1.16.0
 urllib3==2.2.3
